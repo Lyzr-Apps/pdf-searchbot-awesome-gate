@@ -1,0 +1,18 @@
+{
+  "agents": [
+    {
+      "name": "Knowledge Search Agent",
+      "agent_id": "697b75c7c03792e039e5db11",
+      "type": "single",
+      "purpose": "assistant",
+      "trigger": "search_button"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "User PDFs Knowledge Base",
+      "rag_id": "697b75befd1daac38e53b476",
+      "rag_name": "userpdfsknowledgebase0vbj"
+    }
+  ]
+}

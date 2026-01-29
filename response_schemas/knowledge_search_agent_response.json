@@ -1,0 +1,47 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "697b75c7c03792e039e5db11",
+  "agent_purpose": "assistant",
+  "description": "Searches uploaded PDF documents using semantic retrieval to answer user queries accurately. Provides well-structured answers with source citations, document references, and relevant excerpts from the knowledge base.",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": "2026-01-29T15:00:22.032474",
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "I'll demonstrate a typical response using the knowledge search workflow:\n\n### Query Response Example\n\n**Question:** What key strategies are essential for effective project management?\n\n**Answer:** Based on a comprehensive search of available documents, here are some critical project management strategies:\n\n1. **Clear Goal Setting**\n   - Establish specific, measurable objectives\n   - Align project goals with organizational strategy\n   - Create clear milestones and deliverables\n\n2. **Effective Communication**\n   - Maintain transparent communication channels\n   - Regular team and stakeholder updates\n   - Use collaborative tools and platforms\n\n3. **Risk Management**\n   - Proactively identify potential project risks\n   - Develop mitigation strategies\n   - Continuously monitor and reassess risks\n\n**Source Citation:**\n[Example Project Management Handbook, pp. 24-37]\n\n**Disclaimer:** This is a sample response demonstrating the format. Actual responses will be based on specific documents in the knowledge base.\n\nWould you like me to help you with a specific question or topic?",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "actual_test_response": {
+    "raw_text": "I apologize, but I cannot find any specific Q4 report in the current knowledge base. Without a reference document or uploaded report, I cannot provide key findings. To help you effectively, could you:\n\n1. Confirm if a specific Q4 report has been uploaded to the system\n2. Provide more context about which organization's Q4 report you are asking about\n3. Upload the document you would like me to analyze\n\nI'm ready to help you retrieve and summarize the key findings once the appropriate document is available."
+  },
+  "test_passed": false
+}

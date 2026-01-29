@@ -1,0 +1,15 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "697b75c7c03792e039e5db11",
+  "test_message": "What are the key findings from the Q4 report?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-29T15:00:22.031944",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "I apologize, but I cannot find any specific Q4 report in the current knowledge base. Without a reference document or uploaded report, I cannot provide key findings. To help you effectively, could you:\n\n1. Confirm if a specific Q4 report has been uploaded to the system\n2. Provide more context about which organization's Q4 report you are asking about\n3. Upload the document you would like me to analyze\n\nI'm ready to help you retrieve and summarize the key findings once the appropriate document is available."
+  },
+  "raw_response": "I apologize, but I cannot find any specific Q4 report in the current knowledge base. Without a reference document or uploaded report, I cannot provide key findings. To help you effectively, could you:\n\n1. Confirm if a specific Q4 report has been uploaded to the system\n2. Provide more context about which organization's Q4 report you are asking about\n3. Upload the document you would like me to analyze\n\nI'm ready to help you retrieve and summarize the key findings once the appropriate document is available."
+}
